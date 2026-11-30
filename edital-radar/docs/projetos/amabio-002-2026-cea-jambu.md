@@ -318,25 +318,25 @@ Textos longos estão em **rascunho final** abaixo das tabelas — revise antes d
 
 ### Textos prontos — Bloco 1 (colar e ajustar)
 
-#### Q17 — Trajetória (até 3.000)
+#### Q17 — Trajetória (até 3.000) ✅
 
-A Fazendas Up (Visioneer Solution Ltda.) é uma foodtech de Manaus que produz hortaliças em fazenda vertical com hidroponia e ambiente controlado. Constituída em 2023, a empresa nasceu para reduzir a dependência de hortaliças trazidas de outras regiões, oferecer produto fresco com calendário previsível e aplicar tecnologia (iluminação LED, nutrição controlada, rastreabilidade e gestão digital) à horticultura urbana amazônica.
+A Fazendas Up (Visioneer Solution Ltda.) é uma foodtech de Manaus que produz hortaliças em fazenda vertical com hidroponia e ambiente controlado. Constituída em 2023, nasceu para reduzir a dependência de hortaliças trazidas de outras regiões, oferecer produto fresco com calendário previsível e aplicar tecnologia (iluminação LED, nutrição controlada, rastreabilidade e gestão digital) à horticultura urbana amazônica.
 
-A operação combina produção própria e comercialização B2B/B2C, com foco em folhosas, baby leaf, microverdes e flores comestíveis para foodservice e consumo local. Em 2025, a organização consolidou receita proveniente da venda de produtos e recebeu investimento privado para ampliar capacidade produtiva e a plataforma de gestão — base para escalar linhas de espécies da sociobiodiversidade.
+A operação combina produção própria e comercialização, com foco em folhosas, baby leaf, microverdes e flores comestíveis para restaurantes e consumo local. Em 2025, a organização consolidou receita pela venda de produtos e recebeu investimento privado para ampliar capacidade produtiva e a plataforma de gestão, base para escalar linhas de espécies da sociobiodiversidade.
 
-Principais conquistas até aqui: unidade produtiva em Manaus em funcionamento; aprendizado de protocolos de cultivo em ambiente controlado nas condições amazônicas; canal digital e relacionamento com compradores locais; e maturidade mínima de gestão (controles financeiros e operação contínua). O próximo passo estratégico é estruturar uma linha dedicada de jambu (Acmella oleracea), espécie amazônica de uso culinário e tradicional, com oferta estável de folha e piloto de flor, alinhando a Up à bioeconomia e à sociobiodiversidade.
+Principais conquistas: unidade produtiva em Manaus em funcionamento; aprendizado de protocolos de cultivo controlado nas condições amazônicas; canal digital e relacionamento com compradores locais; e maturidade mínima de gestão, com controles financeiros e operação contínua. O próximo passo estratégico é estruturar uma linha dedicada de jambu (Acmella oleracea), espécie amazônica de uso culinário e tradicional, com oferta estável de folha e piloto de flor, alinhando a Up à bioeconomia e à sociobiodiversidade no território.
 
-#### Q18 — Produtos/serviços (até 800)
+#### Q18 — Produtos/serviços (até 800) ✅
 
-Produção e comercialização de hortaliças em fazenda vertical (hidroponia/ambiente controlado): folhosas, baby leaf, microverdes e flores comestíveis, com entrega local em Manaus. Em desenvolvimento no escopo deste edital: linha de jambu (folha padronizada para foodservice e piloto de flor/desidratado), com protocolo técnico e rastreabilidade. Serviços complementares de tecnologia e gestão da produção vertical, quando contratados à parte.
+Produção e comercialização de hortaliças em fazenda vertical (hidroponia e ambiente controlado): folhosas, baby leaf, microverdes e flores comestíveis, com entrega local em Manaus. No escopo deste edital, linha de jambu (folha padronizada para a gastronomia e piloto de flor ou desidratado), com protocolo técnico e rastreabilidade. Serviços complementares de tecnologia e gestão da produção vertical, quando contratados à parte.
 
-#### Q19 — Bioeconomia / sociobiodiversidade (até 1.000)
+#### Q19 — Bioeconomia / sociobiodiversidade (até 1.000) ✅
 
-A Up opera bioeconomia urbana amazônica: produz alimentos em Manaus com menor dependência logística interestadual, uso eficiente de água e área, e rastreabilidade do cultivo à entrega. O vínculo direto com a sociobiodiversidade se dá pelo jambu (Acmella oleracea), espécie nativa/amazônica de uso culinário e tradicional, listada no escopo de produtos da sociobiodiversidade. O projeto estrutura protocolo, padronização e continuidade de oferta — condições para valorizar a espécie no mercado local sem pressionar cadeias irregulares de campo — e abre piloto de flor/desidratado com maior valor agregado, mantendo a produção sob controle higiênico e rastreável.
+A Up opera bioeconomia urbana amazônica: produz alimentos em Manaus com menor dependência logística interestadual, uso eficiente de água e área, e rastreabilidade do cultivo à entrega. O vínculo direto com a sociobiodiversidade se dá pelo jambu (Acmella oleracea), espécie amazônica de uso culinário e tradicional. O projeto estrutura protocolo, padronização e continuidade de oferta para valorizar a espécie no mercado local sem pressionar cadeias irregulares de campo, e abre piloto de flor ou desidratado com maior valor agregado, sob controle higiênico e rastreável. Assim, Manaus passa a reter valor e protagonismo sobre um ativo da sociobiodiversidade que já cresce em outras praças da Amazônia Legal.
 
-#### Q24 — Clientes (até 700)
+#### Q24 — Clientes (até 700) ✅
 
-Principais clientes: estabelecimentos de foodservice em Manaus (restaurantes, bares e pontos de comida regional), compradores B2B de hortaliças frescas e consumidores finais via canal digital próprio. No projeto de jambu, o foco comercial será restaurantes e casas especializadas em culinária amazônica (incluindo demanda por folha para pratos regionais), com amostragem de flor para uso gourmet. Nomes comerciais omitidos por confidencialidade; prioriza-se relacionamento recorrente e calendário de entrega.
+Principais clientes: estabelecimentos de gastronomia em Manaus (restaurantes, bares e pontos de comida regional), compradores de hortaliças frescas e consumidores finais via canal digital próprio. No projeto de jambu, o foco será restaurantes e casas de culinária amazônica, com demanda por folha para pratos regionais, e amostragem de flor para uso gourmet. Nomes comerciais omitidos por confidencialidade; prioriza-se relacionamento recorrente e calendário de entrega.
 
 ---
 
@@ -346,31 +346,31 @@ Principais clientes: estabelecimentos de foodservice em Manaus (restaurantes, ba
 |---|--------|----------|
 | **50** | Linha temática principal | **Produção e processos** ✅ |
 | **51** | Título | **Fazenda vertical de jambu em Manaus: protocolo, rastreabilidade e piloto de flor** ✅ |
-| **52** | Resumo público | ✅ ver texto abaixo |
-| 53.1 | Municípios/territórios | **Manaus/AM — unidade produtiva Fazendas Up (Tarumã)** ✅ |
-| 53.2 | Estados execução | **AM — Amazonas** ✅ |
-| **54** | Problema | ✅ ver texto abaixo |
-| **55** | Justificativa | ✅ ver texto abaixo |
-| **56** | Objetivo geral | ✅ ver texto abaixo |
-| **57.1** | Obj. específico 1 | ✅ validar protocolo folha/flor |
-| **57.2** | Obj. específico 2 | ✅ operar linha + rastreabilidade |
-| **57.3** | Obj. específico 3 | ✅ estruturar canal B2B + piloto flor |
-| **58** | Resultados concretos | ✅ ver texto abaixo |
-| **59** | Indicadores (≤4) | ✅ ver lista fechada abaixo |
-| **60** | Novo/diferente | ✅ ver texto abaixo |
+| **52** | Resumo público | ✅ abaixo (485/1000) |
+| 53.1 | Municípios/territórios | **Manaus/AM, unidade produtiva Fazendas Up (Tarumã)** ✅ |
+| 53.2 | Estados execução | **AM Amazonas** ✅ |
+| **54** | Problema | ✅ v3 travado |
+| **55** | Justificativa | ✅ abaixo (1781/2400) |
+| **56** | Objetivo geral | ✅ abaixo (199/300) |
+| **57.1** | Obj. específico 1 | ✅ protocolo |
+| **57.2** | Obj. específico 2 | ✅ módulo + rastreio |
+| **57.3** | Obj. específico 3 | ✅ canal + piloto flor |
+| **58** | Resultados concretos | ✅ abaixo |
+| **59** | Indicadores (≤4) | ✅ lista fechada abaixo |
+| **60** | Novo/diferente | ✅ abaixo |
 | 61 | Estágio ao final | ⚠️ *sugestão: **Escala inicial / Tração consolidada** — escolher a opção do Pipefy imediatamente acima da atual* |
-| **62** | Como será executado | ✅ ver texto abaixo |
-| **63** | Coordenação | ⚠️ ver modelo abaixo *(inserir nome)* |
-| **64** | Equipe | ✅ ver texto abaixo |
-| 65 | Nº pessoas no projeto | ⚠️ *sugestão 4–6 (coordenação, técnico, apoio P&D, comercial)* |
-| **66** | Uso dos R$ 300 mil | ✅ ver texto abaixo |
-| **67** | Anexo B .xlsx | 📎 montar (B.1 / B.2 / B.3 todos OK) |
-| 68 | Envolve PCT / agricultores familiares? | **Não** ✅ *(Sim só com vínculo real documentável)* |
-| 70.1 | Total beneficiados (sem duplicidade) | ⚠️ *alinhar Anexo B — sugestão inicial: equipe do projeto + compradores B2B impactados (ex. 15–40)* |
-| 70.2–70.6 | Mulheres / jovens / indígenas / quilombolas / extrativistas | ⚠️ *(0 se não houver meta específica)* |
+| **62** | Como será executado | ✅ abaixo |
+| **63** | Coordenação | 🔒 inserir nome |
+| **64** | Equipe | ✅ abaixo |
+| 65 | Nº pessoas no projeto | ⚠️ sugestão 4 a 6 |
+| **66** | Uso dos R$ 300 mil | ✅ abaixo |
+| **67** | Anexo B .xlsx | 📎 montar (B.1 / B.2 / B.3) |
+| 68 | Envolve PCT / agricultores familiares? | **Não** ✅ |
+| 70.1 | Total beneficiados (sem duplicidade) | ⚠️ alinhar Anexo B |
+| 70.2–70.6 | Mulheres / jovens / indígenas / quilombolas / extrativistas | ⚠️ |
 | 70.7 | Comunidades beneficiadas | **0** ✅ |
-| **71** | Benefícios socioambientais | ✅ ver texto abaixo |
-| **72** | Riscos e mitigação | ✅ ver texto abaixo |
+| **71** | Benefícios socioambientais | ✅ abaixo |
+| **72** | Riscos e mitigação | ✅ abaixo |
 | 73 | Envolve TI/quilombo/PCT / anuência? | **Não** ✅ |
 
 #### Q59 — Indicadores travados (4)
@@ -386,72 +386,86 @@ Metas numéricas → só no Anexo B.
 
 ### Textos prontos — Bloco 2
 
-#### Q52 — Resumo (até 1.000 · público)
+#### Q52 — Resumo (até 1.000 · público) ✅ 485/1000
 
-O projeto implanta em Manaus uma linha de jambu em fazenda vertical, com protocolo de cultivo, rastreabilidade e oferta contínua de folha para o foodservice local, além de um piloto de flor/desidratado. A execução ocorre na unidade da Fazendas Up, com investimentos em equipamentos elegíveis, insumos, serviços técnicos e equipe dedicada, no prazo de até 10 meses. Espera-se padronizar qualidade, reduzir perdas e irregularidade de fornecimento e gerar evidências de mercado para escalar a bioeconomia do jambu na Amazônia urbana.
+O projeto cria em Manaus uma linha de jambu em fazenda vertical, com protocolo de cultivo, rastreabilidade e oferta contínua de folha para restaurantes e a gastronomia local, além de um piloto de flor e produto desidratado. A execução será na unidade da Fazendas Up, em até 10 meses. O resultado esperado é jambu padronizado o ano todo, menos perdas e irregularidade de fornecimento, e evidências de mercado para a cidade reter valor sobre uma espécie da sociobiodiversidade amazônica.
 
-#### Q54 — Problema (até 2.400)
+#### Q54 — Problema (até 2.400) ✅ travado v3
 
-Em Manaus, o jambu chega ao foodservice com oferta irregular em volume, qualidade e calendário. O produto é perecível; a cadeia local ainda é pouco estruturada (produção fragmentada, baixa padronização, pouca rastreabilidade), o que gera rupturas de fornecimento, desperdício e dificuldade de planejamento para restaurantes e outros compradores. Ao mesmo tempo, a demanda culinária regional é permanente, e usos de flor/gourmet avançam em outras praças da Amazônia Legal, enquanto Manaus permanece atrás em continuidade e padrão.
+O jambu (Acmella oleracea) é patrimônio vivo da sociobiodiversidade amazônica: símbolo da gastronomia regional, presente na cultura alimentar e com usos tradicionais, culinários e, cada vez mais, gourmet e de maior valor agregado (folha e flor). Na Amazônia Legal, com destaque para o Pará, a espécie já movimenta cadeias periurbanas, inovação em alimentos e bebidas e interesse industrial. O valor econômico e simbólico do jambu cresce. O problema central, porém, é que essa valorização ainda não se traduz, em Manaus e no Amazonas urbano, em uma oferta contínua, padronizada e rastreável capaz de sustentar mercado, renda e identidade local em escala.
 
-A Fazendas Up já opera horticultura em ambiente controlado, mas ainda não dispõe de uma linha dedicada de jambu com protocolo validado, capacidade previsível e instrumentos de rastreio/comercialização específicos. Sem esse salto, a empresa permanece concentrada em folhosas convencionais e deixa de transformar uma espécie da sociobiodiversidade em produto estável de mercado. O obstáculo concreto é a combinação de: (i) ausência de protocolo nutricional/manejo de jambu em fazenda vertical nas condições locais; (ii) falta de módulo produtivo dimensionado para entrega contínua; (iii) baixa estruturação de canal B2B para a espécie; e (iv) inexistência de piloto controlado de flor/desidratado com dados de rendimento e qualidade.
+Na capital amazonense, restaurantes e a gastronomia de base regional convivem com fornecimento irregular: oscilação de volume e qualidade, alta perecibilidade, pouca padronização e quase nenhuma rastreabilidade. Isso gera rupturas de cardápio, desperdício, insegurança para compradores e, no plano coletivo, um paradoxo duro para a bioeconomia. Uma espécie amazônica valorizada nacional e internacionalmente permanece, em Manaus, sujeita a cadeia frágil, enquanto outras praças estruturam produção, flor de maior valor e narrativas de origem. Quando a sociobiodiversidade não encontra infraestrutura produtiva moderna no território, a região perde a chance de reter valor, emprego e protagonismo sobre o próprio ativo.
 
-#### Q55 — Justificativa (até 2.400)
+A Fazendas Up já opera fazenda vertical em Manaus e domina cultivo controlado de hortaliças, com venda local. O obstáculo concreto que limita o próximo desenvolvimento, e a contribuição da empresa à sociobiodiversidade urbana, é a ausência de uma linha dedicada de jambu. Sem protocolo técnico validado nas condições locais, sem módulo para entrega contínua de folha, sem rastreabilidade da linha e sem piloto de flor ou desidratado com evidências de qualidade e mercado, a cidade continua sem a ponte entre demanda gastronômica permanente e produção previsível. Resolver esse gap não é só ampliar o portfólio da Up: é estruturar, em Manaus, a base produtiva que a bioeconomia do jambu ainda não tem, com a convicção de que tecnologia, protocolo e canal comercial podem transformar irregularidade em oferta estável e espécie nativa em produto competitivo da Amazônia urbana.
 
-O projeto é importante porque conecta uma espécie amazônica de alto valor cultural e gastronômico a um modo de produção capaz de garantir continuidade, higiene e rastreabilidade em Manaus — alinhado às linhas de produção/processos e, de forma necessária, a mercado/comercialização. O apoio do Edital Amabio 002/2026 é decisivo neste momento: permite adquirir equipamentos e serviços técnicos elegíveis, dedicar equipe à validação do protocolo e abrir canal B2B sem comprometer o caixa operacional da empresa, que já fatura com hortaliças mas precisa de investimento pontual para diversificar para sociobiodiversidade com rigor técnico.
+#### Q55 — Justificativa (até 2.400) ✅ 1781/2400
 
-Com os R$ 300 mil não reembolsáveis, a Up reduz o risco tecnológico da adaptação do jambu à fazenda vertical, gera indicadores verificáveis (volume, processos aprimorados, solução de rastreio, canais) e cria base para escala pós-projeto com recursos próprios ou crédito. A intervenção é oportuna porque há operação, gestão e demanda local já existentes — falta o módulo de jambu estruturado. Sem o edital, o desenvolvimento do protocolo e do piloto de flor tenderia a ser mais lento, fragmentado e sem a mesma densidade de evidências exigida para mercado e futuros financiamentos.
+Justifica-se realizar este projeto porque Manaus precisa de infraestrutura produtiva capaz de transformar o jambu, patrimônio da sociobiodiversidade amazônica, em oferta contínua, segura e rastreável para a gastronomia e para usos de maior valor. Enquanto outras praças da Amazônia Legal avançam em cadeias, inovação e narrativas de origem, a capital amazonense ainda convive com fornecimento irregular de uma espécie que carrega identidade cultural e potencial econômico. Estruturar protocolo, capacidade e canal comercial em fazenda vertical é uma resposta direta a esse descompasso: aproxima a sociobiodiversidade de um modelo urbano moderno, sem depender de cadeias frágeis e sem abrir pressão sobre territórios sensíveis.
 
-#### Q56 — Objetivo geral (até 300)
+O projeto se enquadra na linha de Produção e processos (protocolo, módulo produtivo, padronização, rastreabilidade e redução de perdas) e, de forma necessária, em Mercado e comercialização (canal B2B, evidências de demanda e piloto de flor). O apoio do Edital Amabio 002/2026 é decisivo agora porque a Fazendas Up já opera, já fatura com hortaliças e já domina cultivo controlado em Manaus, mas precisa de investimento pontual e não reembolsável para validar a linha de jambu com rigor técnico, sem comprometer o caixa do dia a dia. Os R$ 300 mil permitem equipamentos e serviços elegíveis, equipe dedicada, testes de flor e abertura comercial com indicadores verificáveis.
 
-Implantar em Manaus linha de jambu em fazenda vertical com protocolo validado, rastreabilidade e oferta contínua de folha ao foodservice, incluindo piloto de flor/desidratado.
+Sem o edital, o desenvolvimento tenderia a ser mais lento e fragmentado, e Manaus seguiria sem a ponte entre demanda gastronômica permanente e produção previsível de jambu. Com o apoio, a região ganha base produtiva, a empresa diversifica para sociobiodiversidade e o Programa encontra um caso concreto de bioeconomia urbana amazônica com caminho claro de escala após o projeto.
 
-#### Q57.1 (até 300)
+#### Q56 — Objetivo geral (até 300) ✅ 199/300
 
-Validar protocolo técnico de cultivo de jambu em fazenda vertical (folha e flor), com parâmetros de nutrição, manejo, qualidade e perda pós-colheita documentados.
+Estruturar em Manaus a base produtiva de jambu em fazenda vertical, com protocolo, rastreabilidade e oferta contínua de folha, além de piloto de flor, para a gastronomia local e a bioeconomia urbana.
 
-#### Q57.2 (até 300)
+#### Q57.1 (até 300) ✅
 
-Operar módulo produtivo de jambu com metas mensais de folha, padronização de apresentação e sistema de rastreabilidade lote a lote em uso.
+Validar protocolo técnico de cultivo de jambu em fazenda vertical (folha e flor), com parâmetros de nutrição, manejo, qualidade e perda pós-colheita documentados para uso contínuo.
 
-#### Q57.3 (até 300)
+#### Q57.2 (até 300) ✅
 
-Estruturar canal B2B local para folha de jambu e concluir piloto de flor/desidratado com evidências de rendimento, qualidade e interesse comercial.
+Operar módulo produtivo de jambu com entrega contínua de folha padronizada e rastreabilidade lote a lote em uso, reduzindo irregularidade de abastecimento à gastronomia de Manaus.
 
-#### Q58 — Resultados (até 2.000)
+#### Q57.3 (até 300) ✅
 
-1) Protocolo de jambu em fazenda vertical documentado e em uso (folha e flor).  
-2) Capacidade de entrega contínua de folha padronizada ao foodservice manauara, com volume mensal e redução de irregularidade frente ao baseline de mercado.  
-3) Rastreabilidade e fichas técnicas implantadas (origem, lote, data, parâmetros de cultivo).  
-4) Piloto de flor/desidratado concluído, com dados de rendimento/qualidade e primeiros contatos ou pedidos B2B; canal de venda do jambu estruturado ou ampliado no portfólio da Up.
+Abrir canal comercial local para jambu e concluir piloto de flor ou desidratado com evidências de rendimento, qualidade e interesse de compradores, elevando o valor da espécie no território.
 
-#### Q60 — O que há de novo (até 2.000)
+#### Q58 — Resultados (até 2.000) ✅
 
-A inovação combina três camadas: (1) adaptação do jambu — espécie da sociobiodiversidade amazônica — ao cultivo em fazenda vertical/hidroponia em Manaus, com protocolo próprio; (2) implantação de rastreabilidade operacional da linha, elevando padrão higiênico e previsibilidade frente à cadeia informal; (3) piloto de flor/desidratado como produto de maior valor, ainda raro em oferta contínua na cidade. Diferencia-se da produção de campo por calendário anual, controle nutricional e repetibilidade, e das hortaliças já produzidas pela Up por focar uma espécie amazônica com narrativa de bioeconomia e potencial gastronômico regional.
+1) Protocolo de jambu em fazenda vertical documentado e em uso para folha e flor, replicável após o projeto.
+2) Oferta contínua de folha padronizada à gastronomia de Manaus, com volume mensal e menor irregularidade frente ao cenário atual de abastecimento.
+3) Rastreabilidade e fichas técnicas implantadas (origem, lote, datas e parâmetros de cultivo), elevando segurança e confiança do comprador.
+4) Piloto de flor ou desidratado concluído, com dados de rendimento e qualidade, primeiros contatos comerciais e canal de venda do jambu estruturado no portfólio da Up, gerando evidência de que a sociobiodiversidade pode virar produto competitivo na Amazônia urbana.
 
-#### Q62 — Execução (até 1.200)
+#### Q60 — O que há de novo (até 2.000) ✅
 
-Em até 10 meses: (M1–2) detalhar protocolo, adquirir equipamentos elegíveis, baseline de mercado e cartas de intenção; (M3–5) ramp-up de folha, padronização e controle de perdas; (M4–7) ciclos piloto de flor e secagem/desidratação leve elegível; (M5–9) vendas/testes B2B e vitrine no canal digital; (M8–10) consolidar indicadores, prestação de contas e plano de continuidade. Investimentos: torres/sistemas de cultivo, sensores/controle, insumos, serviços técnicos (P&D/laudos/embalagem), RH do projeto e comunicação do produto — sem obras.
+O projeto traz três novidades concretas para Manaus. A primeira é adaptar o jambu, espécie da sociobiodiversidade amazônica, ao cultivo em fazenda vertical com protocolo próprio de nutrição e manejo, algo ainda pouco estruturado na cidade para entrega contínua. A segunda é implantar rastreabilidade operacional da linha, com lote e parâmetros de cultivo acessíveis ao comprador, o que eleva o padrão diante de cadeias informais e irregularidade de qualidade. A terceira é o piloto de flor ou desidratado, produto de maior valor e ainda raro em oferta estável no mercado local.
 
-#### Q63 — Coordenação (até 500) — modelo
+Em relação à produção de campo, a diferença está no calendário anual, no controle nutricional, na repetibilidade e na higiene previsível. Em relação ao portfólio atual da Up, a diferença está em sair das folhosas convencionais e colocar uma espécie amazônica no centro, com narrativa de bioeconomia, identidade regional e potencial gastronômico. O novo não é só tecnologia: é juntar fazenda vertical e sociobiodiversidade para Manaus reter valor sobre um ativo que já valoriza em outras praças.
 
-[NOME], [cargo] da Fazendas Up, responsável pela coordenação do projeto, gestão financeira e interface com o Banco da Amazônia. Experiência na implantação e operação da fazenda vertical em Manaus, comercialização de hortaliças e gestão de equipe produtiva. Apoio técnico de cultivo e comercial B2B na execução diária.
+#### Q62 — Execução (até 1.200) ✅
 
-#### Q64 — Equipe (até 1.500)
+O projeto será executado em até 10 meses na unidade da Fazendas Up em Manaus. Nos meses 1 e 2: detalhar o protocolo, adquirir equipamentos elegíveis, fazer baseline de mercado e cartas de intenção com compradores. Dos meses 3 a 5: ramp-up da folha, padronização de apresentação e controle de perdas pós-colheita. Em paralelo, dos meses 4 a 7: ciclos piloto de flor e secagem ou desidratação leve elegível. Dos meses 5 a 9: testes e vendas B2B, vitrine no canal digital e coleta de feedback. Nos meses 8 a 10: consolidar indicadores, prestar contas e registrar o plano de continuidade.
 
-Coordenação geral (gestão, cronograma, compras elegíveis, prestações de contas); técnico(a) de cultivo (protocolo, produção folha/flor, qualidade); apoio P&D/consultoria nutricional ou laboratorial pontual; comercial B2B (LOIs, foodservice, feedback de produto); apoio administrativo-financeiro do projeto. Funções podem ser cumulativas conforme porte da equipe; contratos de terceiros apenas para serviços elegíveis previstos no orçamento.
+Os investimentos concentram-se em sistemas de cultivo e controle, insumos, serviços técnicos (apoio a protocolo, laudos, embalagem e comercial), equipe dedicada e comunicação do produto jambu. Não há obras. A lógica é validar processo, operar a linha e provar mercado no mesmo ciclo, para a sociobiodiversidade sair do discurso e entrar em operação contínua.
 
-#### Q66 — R$ 300 mil (até 800)
+#### Q63 — Coordenação (até 500) 🔒 inserir nome
 
-Aplicação prevista: ~40–45% máquinas/equipamentos/ferramentas da linha de jambu; ~10–15% insumos e materiais de consumo; ~15–20% serviços de terceiros (P&D, laudos, design, apoio comercial); até 25% recursos humanos dedicados; ~5–8% comunicação do produto; até 15% custos administrativos indispensáveis. Detalhamento e cronograma financeiro no Anexo B, totalizando R$ 300.000,00 sem contrapartida.
+[NOME], [cargo] da Fazendas Up, responsável pela coordenação do projeto, gestão financeira e interface com o Banco da Amazônia. Experiência na implantação e operação da fazenda vertical em Manaus, comercialização de hortaliças e gestão de equipe produtiva. Apoio técnico de cultivo e comercial na execução diária.
 
-#### Q71 — Benefícios socioambientais (até 1.500)
+#### Q64 — Equipe (até 1.500) ✅
 
-Benefícios econômicos: nova linha de receita baseada em sociobiodiversidade, empregos/ocupação na operação e maior previsibilidade para o foodservice local. Sociais: valorização do jambu na gastronomia de Manaus com produto seguro e rastreável; capacitação da equipe em protocolo de espécie nativa. Ambientais: produção urbana com uso eficiente de água e área; potencial redução de perdas por perecibilidade e de dependência de longas cadeias logísticas; base para escala sem abrir novas frentes de pressão sobre territórios sensíveis. O projeto não executa ações em terras indígenas ou quilombolas.
+A equipe reúne coordenação geral (cronograma, compras elegíveis, gestão financeira e prestações de contas junto ao edital); técnico de cultivo (protocolo, produção de folha e flor, qualidade e perdas); apoio pontual de P&D ou consultoria nutricional e laboratorial para validar parâmetros; comercial B2B (relacionamento com restaurantes e gastronomia local, amostras, feedback e abertura de canal); e apoio administrativo do projeto.
 
-#### Q72 — Riscos e mitigação (até 1.200)
+Funções podem ser cumulativas conforme o porte da operação. Terceiros entram só em serviços elegíveis previstos no orçamento. O desenho privilegia quem já conhece a fazenda vertical em Manaus e quem vai garantir que o jambu saia do piloto para rotina produtiva e comercial.
 
-Riscos: adaptação agronômica do jambu à hidroponia (mitigar com ciclos curtos de teste e apoio técnico); falha ou atraso de equipamentos (fornecedores alternativos e cronograma folgado em M1–2); baixa adesão inicial de compradores (LOIs, amostras, preço-piloto); perecibilidade da folha (padronização pós-colheita e logística curta urbana); necessidade de energia/insumos (controles e estoque mínimo). Licenças: manter alvarás da unidade; SisGen/anuência PCT **não se aplicam** neste desenho (sem acesso a conhecimento tradicional associado nem execução em território tradicional). Impactos negativos ambientais são baixos e contidos à unidade já existente; resíduos orgânicos tratados conforme rotina da planta.
+#### Q66 — R$ 300 mil (até 800) ✅
+
+Os R$ 300 mil serão aplicados na linha de jambu: cerca de 40 a 45% em máquinas, equipamentos e ferramentas; 10 a 15% em insumos e materiais de consumo; 15 a 20% em serviços de terceiros (protocolo, laudos, design e apoio comercial); até 25% em recursos humanos dedicados; 5 a 8% em comunicação do produto; e até 15% em custos administrativos indispensáveis. O total é R$ 300.000,00, sem contrapartida, com detalhe no Anexo B. A prioridade é capacidade produtiva, protocolo e evidência de mercado para a sociobiodiversidade em Manaus.
+
+#### Q71 — Benefícios socioambientais (até 1.500) ✅
+
+O projeto gera benefícios econômicos ao criar linha de receita baseada em sociobiodiversidade, ocupar equipe na operação e dar previsibilidade de abastecimento à gastronomia de Manaus. No plano social, valoriza o jambu na cultura alimentar local com produto seguro e rastreável, fortalece a identidade amazônica na mesa e capacita a equipe em protocolo de espécie nativa. No plano ambiental, produz em ambiente urbano com uso eficiente de água e área, reduz perdas por perecibilidade e diminui a dependência de cadeias longas e irregulares, sem abrir novas frentes de pressão sobre territórios sensíveis.
+
+A aposta é positiva: quando Manaus estrutura oferta contínua de jambu, a região retém valor sobre um ativo próprio, em vez de assistir a valorização da espécie só em outras praças. O projeto não executa ações em terras indígenas ou quilombolas.
+
+#### Q72 — Riscos e mitigação (até 1.200) ✅
+
+Principais riscos: adaptação agronômica do jambu à hidroponia (ciclos curtos de teste e apoio técnico); atraso de equipamentos (fornecedores alternativos e folga no início do cronograma); baixa adesão inicial de compradores (amostras, preço piloto e cartas de intenção); perecibilidade da folha (padronização pós-colheita e logística urbana curta); e variação de energia ou insumos (controles e estoque mínimo).
+
+Licenças e alvarás da unidade serão mantidos. SisGen e carta de anuência de povos e comunidades tradicionais não se aplicam neste desenho, pois não há acesso a conhecimento tradicional associado nem execução em território tradicional. Impactos ambientais negativos são baixos e contidos à planta já existente; resíduos orgânicos seguem a rotina da unidade. A mitigação privilegia aprendizado rápido e correção de curso sem comprometer o resultado de oferta contínua.
 
 ---
 
@@ -483,17 +497,17 @@ Riscos: adaptação agronômica do jambu à hidroponia (mitigar com ciclos curto
 
 ---
 
-## 12. Fila restante (após o mapa preenchido)
+## 12. Fila restante
 
-Textos do mérito (Q17–19, Q24, Q52–66, Q71–72) já estão no mapa como rascunho final. Próximo:
+Textos de mérito reescritos no padrão Q54 (sociobiodiversidade na frente, sem travessões): Q17–19, Q24, Q52, Q54–60, Q62, Q64, Q66, Q71–72.
 
-1. **Revisar textos** — você lê e marca cortes/ajustes de tom ou fatos  
-2. **Preencher ⚠️ e 🔒** — receitas 2023/24, maturidade (a vs c), headcount, representante, estágio Pipefy  
-3. **Anexo B (Q67)** — B.1 / B.2 / B.3 com metas dos 4 indicadores  
-4. **Q63** — inserir nome e experiência do coordenador  
-5. **Uploads Q44–49 + Bloco 3 + envio**
+Próximo:
+1. Você revisa/corta o que quiser nos textos ✅  
+2. Preencher ⚠️ e 🔒 (receitas, headcount, representante, Q63)  
+3. Anexo B (Q67) com metas dos 4 indicadores  
+4. Uploads + Bloco 3 + envio
 
-**Próximo passo:** revisar os textos prontos (começar por Q17–19 e Q52) ou cravar números ⚠️.
+**Próximo passo sugerido:** Anexo B ou revisão pontual de algum texto.
 
 ---
 
