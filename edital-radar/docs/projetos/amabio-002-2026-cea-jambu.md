@@ -1,10 +1,11 @@
 # Estrutura-base — Amabio 002/2026 · CEA + Jambu
 
-**Status:** mapa Pipefy preenchido (textos Bloco 1–2 + cadastral público); falta 🔒 pessoal, ⚠️ números e 📎 uploads  
-**Edital:** Banco da Amazônia — Edital Amabio 002/2026  
+**Status:** documento de inscrição coerente publicado  
+**Fonte da verdade para colar/enviar:** [`amabio-002-2026-documento-inscricao.md`](amabio-002-2026-documento-inscricao.md) (Pipefy + B.1/B.2/B.3 alinhados ao Anexo A.2)  
+**Edital:** Banco da Amazônia · Edital Amabio 002/2026  
 **Inscrições:** 10/11/2026 a 18/12/2026 (23h59 Brasília)  
 **Formulário:** [Pipefy — Inscrição](https://app.pipefy.com/public/form/y4ALGRpX)  
-**Atenção:** o formulário **não salva rascunho**. Preparar tudo no Word do edital + neste doc antes de enviar.  
+**Atenção:** o formulário **não salva rascunho**.  
 **Atualizado:** 2026-11-30
 
 ---
@@ -131,29 +132,32 @@ flowchart LR
 
 ---
 
-## 6. Orçamento-base (R$ 300.000)
+## 6. Orçamento-base (R$ 300.000) — prévia alinhada ao Anexo A.2
 
-Distribuição-alvo dentro das **despesas elegíveis** (itens 4.3 / 4.4 do edital). Valores finos no tópico 4.
+Distribuição pelos **8 blocos da aba B.2**. Detalhe itemizado na seção Q66 / Prévia B.2.
 
-| Rubrica | % alvo | Teto edital | Notas |
-|---------|--------|-------------|--------|
-| Máquinas, equipamentos e ferramentas (CEA + apoio) | 40–45% | — | Torres/NFT, sensores, apoio a secagem se elegível — **sem obra** |
-| Insumos e materiais de consumo | 10–15% | — | Nutrição, embalagens, insumos de cultivo elegíveis |
-| Serviços de terceiros | 15–20% | — | P&D nutricional, laudos, design embalagem, apoio comercial |
-| Recursos humanos dedicados ao projeto | até 25% | **máx. 25%** | Técnico CEA, coordenação, comercial do projeto |
-| Comunicação / promoção comercial do jambu | 5–8% | — | Material educativo/comercial do produto do projeto |
-| Custos administrativos indispensáveis | até 15% | **máx. 15%** | Água, energia, contábil do projeto, etc. |
+| Bloco B.2 | Prévia (R$) | % | Teto |
+|-----------|-------------|---|------|
+| 1. Recursos humanos | 70.000 | 23,3% | ≤ 75.000 (25%) |
+| 2. Serviços PF | 0 | 0% | — |
+| 3. Serviços PJ | 48.000 | 16,0% | — |
+| 4. Material de consumo | 36.000 | 12,0% | sem insumos vedados (4.4) |
+| 5. Equipamentos e permanente | 126.000 | 42,0% | sem obra |
+| 6. Diárias e passagens | 4.000 | 1,3% | — |
+| 7. Administrativas | 16.000 | 5,3% | ≤ 45.000 (15%) |
+| 8. Outros | 0 | 0% | — |
+| **Total** | **300.000** | 100% | = 300.000 |
 
 ### Vedado (não incluir)
 
 - Obras e reformas (inclusive pequenas adequações físicas)
 - Aquisição de imóveis e veículos
-- Agrotóxicos ou insumos agrícolas sintéticos (item 4.4.1.f)
-- Dívidas, multas, distribuição de lucros, taxa de administração indevida
+- Agrotóxicos ou insumos agrícolas sintéticos (item 4.4)
+- Dívidas, multas, distribuição de lucros, taxa de administração
 
 ### Desembolso (lembrar na execução)
 
-1ª parcela até R$ 150 mil → 2ª até R$ 100 mil → 3ª R$ 50 mil (antecipação temporária pela organização; não é contrapartida). Conta no Banco da Amazônia na contratação.
+1ª parcela até R$ 150 mil → 2ª até R$ 100 mil → 3ª R$ 50 mil (antecipação temporária pela organização; não é contrapartida). Conta no Banco da Amazônia na contratação. A 3ª parcela **já está dentro** dos R$ 300 mil do B.2.
 
 ---
 
@@ -174,12 +178,12 @@ Distribuição-alvo dentro das **despesas elegíveis** (itens 4.3 / 4.4 do edita
 
 ## 8. Equipe e papéis
 
-| Papel | Responsabilidade |
-|-------|------------------|
-| Coordenação Up | Gestão do projeto, prestações de contas, interface Banco da Amazônia |
-| Técnico de cultivo CEA | Protocolo, produção folha/flor, qualidade |
-| Apoio P&D | Nutrição/manejo jambu em hidroponia (UFAM, IFAM ou consultor — definir no aprofundamento) |
-| Comercial B2B / portal | LOIs, foodservice, vitrine digital |
+| Pessoa | Formação / papel | No projeto jambu |
+|--------|------------------|------------------|
+| Adson Bruno Tolentino Lopes | Eng. Controle e Automação · CEO | Coordenação, processo, edital |
+| Karla Beatriz de Souza Maia | Técnica agrícola | Protocolo agronômico, colheita, flor |
+| Adria Victoria dos Anjos Matos de Souza | Bióloga | Fisiologia, nutrição, qualidade, registro |
+| Kailany Barros Soares | Operadora de cultivo (2 anos FV) | Rotina torres/NFT, pH/CE, lotes |
 
 ---
 
@@ -359,17 +363,17 @@ Principais clientes: estabelecimentos de gastronomia em Manaus (restaurantes, ba
 | **59** | Indicadores (≤4) | ✅ lista fechada abaixo |
 | **60** | Novo/diferente | ✅ abaixo |
 | 61 | Estágio ao final | ⚠️ *sugestão: **Escala inicial / Tração consolidada** — escolher a opção do Pipefy imediatamente acima da atual* |
-| **62** | Como será executado | ✅ abaixo |
-| **63** | Coordenação | 🔒 inserir nome |
-| **64** | Equipe | ✅ abaixo |
-| 65 | Nº pessoas no projeto | ⚠️ sugestão 4 a 6 |
-| **66** | Uso dos R$ 300 mil | ✅ abaixo |
+| **62** | Como será executado | ✅ técnico (1154/1200) |
+| **63** | Coordenação | ✅ Adson Bruno Tolentino Lopes (451/500) |
+| **64** | Equipe | ✅ Adson + Karla + Adria + Kailany (1303/1500) |
+| 65 | Nº pessoas no projeto | **4** ✅ *(só equipe direta acima; subir se houver comercial/terceiro dedicado)* |
+| **66** | Uso dos R$ 300 mil | ✅ prévia A.2/B.2 (769/800) · total 300 mil |
 | **67** | Anexo B .xlsx | 📎 montar (B.1 / B.2 / B.3) |
 | 68 | Envolve PCT / agricultores familiares? | **Não** ✅ |
 | 70.1 | Total beneficiados (sem duplicidade) | ⚠️ alinhar Anexo B |
 | 70.2–70.6 | Mulheres / jovens / indígenas / quilombolas / extrativistas | ⚠️ |
 | 70.7 | Comunidades beneficiadas | **0** ✅ |
-| **71** | Benefícios socioambientais | ✅ abaixo |
+| **71** | Benefícios socioambientais | ✅ banca ativista (1406/1500) |
 | **72** | Riscos e mitigação | ✅ abaixo |
 | 73 | Envolve TI/quilombo/PCT / anuência? | **Não** ✅ |
 
@@ -435,31 +439,78 @@ O projeto traz três novidades concretas para Manaus. A primeira é adaptar o ja
 
 Em relação à produção de campo, a diferença está no calendário anual, no controle nutricional, na repetibilidade e na higiene previsível. Em relação ao portfólio atual da Up, a diferença está em sair das folhosas convencionais e colocar uma espécie amazônica no centro, com narrativa de bioeconomia, identidade regional e potencial gastronômico. O novo não é só tecnologia: é juntar fazenda vertical e sociobiodiversidade para Manaus reter valor sobre um ativo que já valoriza em outras praças.
 
-#### Q62 — Execução (até 1.200) ✅
+#### Q62 — Execução (até 1.200) ✅ 1154/1200 · técnico
 
-O projeto será executado em até 10 meses na unidade da Fazendas Up em Manaus. Nos meses 1 e 2: detalhar o protocolo, adquirir equipamentos elegíveis, fazer baseline de mercado e cartas de intenção com compradores. Dos meses 3 a 5: ramp-up da folha, padronização de apresentação e controle de perdas pós-colheita. Em paralelo, dos meses 4 a 7: ciclos piloto de flor e secagem ou desidratação leve elegível. Dos meses 5 a 9: testes e vendas B2B, vitrine no canal digital e coleta de feedback. Nos meses 8 a 10: consolidar indicadores, prestar contas e registrar o plano de continuidade.
+A execução ocorre na unidade vertical da Fazendas Up em Manaus, em hidroponia (torres/NFT) com LED, sem obras. Meses 1 e 2: fechar protocolo de Acmella oleracea (propagação por semente ou estaquia, densidade por canal, fotoperíodo, faixa de pH e condutividade elétrica da solução, reposição de NPK e micronutrientes, monitoramento de temperatura, umidade e oxigênio dissolvido quando aplicável); comprar e instalar módulos, bombas, sensores de pH/CE, datalogger ambiental e kits de análise; calibrar linha e registrar baseline de germinação, rendimento e perda. Meses 3 a 5: operar ciclos sucessivos de folha com colheita padronizada (maços/kg), pós-colheita (higienização, refrigeração, tempo porta a porta) e ficha de lote (data, CE, pH, kg colhido, kg vendável, % perda). Em paralelo, meses 4 a 7: induzir floração em linhas piloto, colher capítulos, secar/desidratar em equipamento elegível com controle de temperatura e umidade residual, e medir rendimento fresco/seco. Meses 5 a 9: amostragem B2B com ficha técnica e rastreio. Meses 8 a 10: SOP final, indicadores e plano de continuidade. Apoio externo só para ajuste nutricional e laudos pontuais.
 
-Os investimentos concentram-se em sistemas de cultivo e controle, insumos, serviços técnicos (apoio a protocolo, laudos, embalagem e comercial), equipe dedicada e comunicação do produto jambu. Não há obras. A lógica é validar processo, operar a linha e provar mercado no mesmo ciclo, para a sociobiodiversidade sair do discurso e entrar em operação contínua.
+#### Q63 — Coordenação (até 500) ✅ 451/500
 
-#### Q63 — Coordenação (até 500) 🔒 inserir nome
+Adson Bruno Tolentino Lopes, fundador e CEO da Fazendas Up, engenheiro de Controle e Automação com mais de 10 anos em automação, PD&I e Indústria 4.0 no polo de Manaus (PLC/SCADA, manutenção e PD&I industrial, inclusive Whirlpool). Implantou e opera a fazenda vertical (hidroponia em torres, LED, pH/nutrientes e rastreabilidade) com venda local. Coordena o Amabio: protocolo de jambu, aquisições elegíveis, indicadores, equipe e prestações de contas.
 
-[NOME], [cargo] da Fazendas Up, responsável pela coordenação do projeto, gestão financeira e interface com o Banco da Amazônia. Experiência na implantação e operação da fazenda vertical em Manaus, comercialização de hortaliças e gestão de equipe produtiva. Apoio técnico de cultivo e comercial na execução diária.
+#### Q64 — Equipe (até 1.500) ✅ 1303/1500
 
-#### Q64 — Equipe (até 1.500) ✅
+A equipe une automação, ciência agrícola, biologia vegetal e operação de fazenda vertical para estruturar a linha de jambu (Acmella oleracea) em Manaus, com protocolo, rastreabilidade e piloto de flor.
 
-A equipe reúne coordenação geral (cronograma, compras elegíveis, gestão financeira e prestações de contas junto ao edital); técnico de cultivo (protocolo, produção de folha e flor, qualidade e perdas); apoio pontual de P&D ou consultoria nutricional e laboratorial para validar parâmetros; comercial B2B (relacionamento com restaurantes e gastronomia local, amostras, feedback e abertura de canal); e apoio administrativo do projeto.
+Adson Bruno Tolentino Lopes (engenheiro de Controle e Automação, fundador/CEO): coordenação geral, aquisições elegíveis, indicadores, interface com o edital e integração dos controles de processo (pH/CE, LED, rastreio).
 
-Funções podem ser cumulativas conforme o porte da operação. Terceiros entram só em serviços elegíveis previstos no orçamento. O desenho privilegia quem já conhece a fazenda vertical em Manaus e quem vai garantir que o jambu saia do piloto para rotina produtiva e comercial.
+Karla Beatriz de Souza Maia (técnica agrícola): protocolo agronômico do jambu em hidroponia (propagação, densidade, manejo, critérios de colheita e pós-colheita), padronização de folha e suporte ao piloto de flor, com qualidade e boas práticas agrícolas adaptadas ao ambiente controlado.
 
-#### Q66 — R$ 300 mil (até 800) ✅
+Adria Victoria dos Anjos Matos de Souza (bióloga): bases biológicas da espécie (fisiologia, morfologia de folha e capítulo floral), apoio ao ajuste da solução nutritiva e ao monitoramento de vigor/qualidade, e registro técnico para ficha de lote e evidências do piloto de flor ou desidratado.
 
-Os R$ 300 mil serão aplicados na linha de jambu: cerca de 40 a 45% em máquinas, equipamentos e ferramentas; 10 a 15% em insumos e materiais de consumo; 15 a 20% em serviços de terceiros (protocolo, laudos, design e apoio comercial); até 25% em recursos humanos dedicados; 5 a 8% em comunicação do produto; e até 15% em custos administrativos indispensáveis. O total é R$ 300.000,00, sem contrapartida, com detalhe no Anexo B. A prioridade é capacidade produtiva, protocolo e evidência de mercado para a sociobiodiversidade em Manaus.
+Kailany Barros Soares (operadora de cultivo, 2 anos em fazenda vertical): execução diária na linha (semeio/estaquia, condução em torres/NFT, leituras de pH/CE, colheita, higiene e lançamento de dados de lote), para o protocolo virar rotina produtiva contínua e oferta estável à gastronomia local.
 
-#### Q71 — Benefícios socioambientais (até 1.500) ✅
+#### Q66 — R$ 300 mil (até 800) ✅ 769/800 · alinhado ao Anexo A.2 / B.2
 
-O projeto gera benefícios econômicos ao criar linha de receita baseada em sociobiodiversidade, ocupar equipe na operação e dar previsibilidade de abastecimento à gastronomia de Manaus. No plano social, valoriza o jambu na cultura alimentar local com produto seguro e rastreável, fortalece a identidade amazônica na mesa e capacita a equipe em protocolo de espécie nativa. No plano ambiental, produz em ambiente urbano com uso eficiente de água e área, reduz perdas por perecibilidade e diminui a dependência de cadeias longas e irregulares, sem abrir novas frentes de pressão sobre territórios sensíveis.
+Os R$ 300.000,00, sem contrapartida, financiam a linha de jambu em Manaus (protocolo, rastreabilidade, folha contínua e piloto de flor), conforme a Planilha Orçamentária (Anexo B.2). Prévia: Bloco 1 RH dedicado até R$ 70 mil (técnica agrícola, bióloga, operadora e coordenação, ≤25%); Bloco 3 serviços PJ cerca de R$ 48 mil (ajuste nutricional, laudos, ficha/embalagem e apoio comercial); Bloco 4 material de consumo cerca de R$ 36 mil (nutrição hidropônica elegível, propagação e embalagem); Bloco 5 equipamentos cerca de R$ 126 mil (torres/NFT, bombas, sensores pH/CE, datalogger e secagem do piloto), sem obras; Bloco 6 diárias/passagens cerca de R$ 4 mil se houver visitas técnicas; Bloco 7 administrativos cerca de R$ 16 mil (≤15%). Detalhe item a item no Anexo B.
 
-A aposta é positiva: quando Manaus estrutura oferta contínua de jambu, a região retém valor sobre um ativo próprio, em vez de assistir a valorização da espécie só em outras praças. O projeto não executa ações em terras indígenas ou quilombolas.
+#### Prévia Anexo B.2 (guia A.2) — total R$ 300.000,00
+
+Ordem do guia: preencher B.1 → B.2 → B.3. Só células laranja; limites OK (RH ≤ R$ 75 mil; admin ≤ R$ 45 mil; total = R$ 300 mil). Sem obras, veículos, imóveis nem insumos agrícolas sintéticos vedados (item 4.4).
+
+| Bloco A.2 | Item (descrição resumida) | Unid. | Qtd | VU (R$) | Total (R$) |
+|-----------|---------------------------|-------|-----|---------|------------|
+| **1. RH** (≤25%) | Coordenação técnica do projeto (Adson) | mês | 10 | 1.800 | 18.000 |
+| 1. RH | Técnica agrícola (Karla) — protocolo/colheita/flor | mês | 10 | 2.200 | 22.000 |
+| 1. RH | Bióloga (Adria) — fisiologia/nutrição/qualidade | mês | 10 | 1.800 | 18.000 |
+| 1. RH | Operadora de cultivo (Kailany) — rotina torres/NFT | mês | 10 | 1.200 | 12.000 |
+| | **Subtotal Bloco 1** | | | | **70.000** (23,3%) |
+| **2. Serviços PF** | (vazio nesta prévia; especialistas pontuais → Bloco 3) | — | — | — | **0** |
+| **3. Serviços PJ** | Consultoria ajuste protocolo nutricional jambu | serviço | 1 | 18.000 | 18.000 |
+| 3. Serviços PJ | Laudos/análises de qualidade (folha/flor) | análise | 8 | 1.500 | 12.000 |
+| 3. Serviços PJ | Design de ficha técnica e embalagem do jambu | serviço | 1 | 8.000 | 8.000 |
+| 3. Serviços PJ | Apoio comercial B2B / materiais de promoção do produto | serviço | 1 | 10.000 | 10.000 |
+| | **Subtotal Bloco 3** | | | | **48.000** |
+| **4. Material de consumo** | Insumos de cultivo hidropônico elegíveis (solução/nutrição) | kit/mês | 10 | 2.000 | 20.000 |
+| 4. Consumo | Propagação (sementes/mudas/meios) | kit | 1 | 8.000 | 8.000 |
+| 4. Consumo | Embalagens e materiais de pós-colheita da folha | lote | 1 | 8.000 | 8.000 |
+| | **Subtotal Bloco 4** | | | | **36.000** |
+| **5. Equipamentos** | Módulos/torres NFT para linha de jambu | un. | 10 | 7.000 | 70.000 |
+| 5. Equipamentos | Bombas e kit de recirculação | un. | 3 | 5.000 | 15.000 |
+| 5. Equipamentos | Sensores/medidores de pH e CE + kits de análise | kit | 3 | 6.000 | 18.000 |
+| 5. Equipamentos | Datalogger ambiental (temp./umidade) | un. | 2 | 4.000 | 8.000 |
+| 5. Equipamentos | Secador/desidratador para piloto de flor | un. | 1 | 15.000 | 15.000 |
+| | **Subtotal Bloco 5** | | | | **126.000** |
+| **6. Diárias e passagens** | Visitas técnicas (ex.: parceria/agricultura familiar periurbana) | diária | 8 | 500 | 4.000 |
+| | **Subtotal Bloco 6** | | | | **4.000** |
+| **7. Administrativas** (≤15%) | Rateio energia/água indispensáveis à linha do projeto | mês | 10 | 1.200 | 12.000 |
+| 7. Admin | Contabilidade/apoio à prestação de contas do projeto | mês | 10 | 400 | 4.000 |
+| | **Subtotal Bloco 7** | | | | **16.000** (5,3%) |
+| **8. Outros** | — | — | — | — | **0** |
+| | **TOTAL** | | | | **300.000** |
+
+**Checagens A.2:** total = 300.000 OK · RH 70.000 ≤ 75.000 OK · admin 16.000 ≤ 45.000 OK · sem obras OK.  
+**3ª parcela (R$ 50 mil):** entra no mesmo orçamento; a Up antecipa com caixa próprio e recebe após contas finais.  
+**Atenção Bloco 4:** lançar como “insumos de cultivo hidropônico elegíveis”, não como agrotóxico/insumo agrícola sintético vedado.
+
+#### Q71 — Benefícios socioambientais (até 1.500) ✅ 1406/1500 · foco banca ativista
+
+O projeto gera benefícios sociais, econômicos e ambientais ao colocar o jambu, patrimônio da sociobiodiversidade amazônica, em base produtiva moderna em Manaus, para a valorização da espécie acontecer no território e não só longe dele.
+
+No plano social e cultural, fortalece a gastronomia amazonense com folha segura, padronizada e rastreável, devolve protagonismo local sobre um alimento de identidade e capacita equipe na adaptação de espécie nativa à fazenda vertical. A execução conta com técnica agrícola, bióloga e operadora de cultivo, ampliando presença feminina em empregos verdes na Amazônia urbana. Não há intervenção em terras indígenas, quilombolas ou unidades de conservação: o impacto é de inclusão produtiva e cultura alimentar na cidade, sem tensionar territórios tradicionais.
+
+No plano econômico, cria linha de receita em sociobiodiversidade, reduz rupturas de abastecimento para restaurantes e gera evidência de mercado (folha contínua e piloto de flor) para Manaus reter valor, emprego e margem sobre um ativo que já cresce em outras praças.
+
+No plano ambiental, o cultivo controlado usa água e área com alta eficiência, evita a lógica de abrir terra para plantar, reduz perdas por perecibilidade e encurta a logística urbana. Protocolo e rastreio fazem o jambu virar produto competitivo aqui: floresta em pé, menos desperdício e bioeconomia que gera renda sem sacrificar o território.
 
 #### Q72 — Riscos e mitigação (até 1.200) ✅
 
